@@ -4,6 +4,7 @@ pub mod http;
 pub mod normalize;
 pub mod onnx;
 pub mod openai;
+pub mod tei;
 
 use crate::Result;
 
